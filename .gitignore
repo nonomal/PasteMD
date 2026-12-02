@@ -255,8 +255,14 @@ nuitka-crash-report.xml
 # AI agent files
 .claude/
 .kilocode/
+.omc/
 AGENTS.md
 CLAUDE.md
+.zcodeignore
+
+# Windows
+nul
+NUL
 
 # macOS
 **/.DS_Store
@@ -266,3 +272,4 @@ CLAUDE.md
 docs/node_modules/
 docs/.vitepress/
 *.bak
+dev_doc/
